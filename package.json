@@ -1,0 +1,14 @@
+{
+  "name": "agriconnect-market",
+  "version": "1.0.0",
+  "description": "MERN Stack Agricultural Marketplace",
+  "scripts": {
+    "server": "cd server && npm start",
+    "client": "cd client && npm run dev",
+    "start": "echo \"Run 'npm run server' in one terminal and 'npm run client' in another.\"",
+    "install-all": "cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
